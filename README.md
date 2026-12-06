@@ -2,7 +2,7 @@
 
 An interactive, gamified **environmental awareness** web app. Restore an illustrated island, complete eco missions, play mini-games, and learn how to protect the planet.
 
-Built as a **frontend-only** app — React + TypeScript + Vite + Tailwind CSS. No backend, database, auth service, or paid API. All progress is saved locally in the browser.
+Built as a website — React + TypeScript + Vite + Tailwind CSS. All progress is saved locally in the browser.
 
 ---
 
