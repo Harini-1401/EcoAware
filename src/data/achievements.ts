@@ -1,0 +1,98 @@
+import type { Achievement } from '@/types'
+
+export const ACHIEVEMENTS: Achievement[] = [
+  {
+    id: 'first-mission',
+    name: 'First Mission',
+    description: 'Complete your first environmental mission.',
+    condition: 'Complete 1 mission',
+    icon: 'Flag',
+    tone: 'leaf',
+    reward: 20,
+  },
+  {
+    id: 'recycling-hero',
+    name: 'Recycling Hero',
+    description: 'Finish a round of Recycling Rush.',
+    condition: 'Complete Recycling Rush',
+    icon: 'Recycle',
+    tone: 'sky',
+    reward: 25,
+  },
+  {
+    id: 'water-guardian',
+    name: 'Water Guardian',
+    description: 'Complete five water challenges.',
+    condition: 'Complete 5 water missions or the Water Guardian game',
+    icon: 'Droplets',
+    tone: 'sky',
+    reward: 30,
+  },
+  {
+    id: 'tree-planter',
+    name: 'Tree Planter',
+    description: 'Plant five trees on your island.',
+    condition: 'Plant 5 trees',
+    icon: 'TreePine',
+    tone: 'leaf',
+    reward: 30,
+  },
+  {
+    id: 'climate-champion',
+    name: 'Climate Champion',
+    description: 'Complete the Eco Quiz with a strong score.',
+    condition: 'Score 80% or more in the Eco Quiz',
+    icon: 'Globe2',
+    tone: 'sun',
+    reward: 35,
+  },
+  {
+    id: 'wildlife-protector',
+    name: 'Wildlife Protector',
+    description: 'Unlock the Wildlife Sanctuary.',
+    condition: 'Unlock the Wildlife Sanctuary area',
+    icon: 'PawPrint',
+    tone: 'earth',
+    reward: 40,
+  },
+  {
+    id: 'eco-explorer',
+    name: 'Eco Explorer',
+    description: 'Visit every area you have unlocked.',
+    condition: 'Visit all unlocked areas',
+    icon: 'Compass',
+    tone: 'sky',
+    reward: 25,
+  },
+  {
+    id: 'planet-saver',
+    name: 'Planet Saver',
+    description: 'Complete the main island restoration.',
+    condition: 'Fully restore the Main Island',
+    icon: 'Sparkles',
+    tone: 'forest',
+    reward: 50,
+  },
+  {
+    id: 'nature-lover',
+    name: 'Nature Lover',
+    description: 'Complete five biodiversity missions.',
+    condition: 'Complete 5 Biodiversity missions',
+    icon: 'Leaf',
+    tone: 'leaf',
+    reward: 35,
+  },
+  {
+    id: 'green-champion',
+    name: 'Green Champion',
+    description: 'Reach Level 5 — Planet Champion.',
+    condition: 'Reach Level 5',
+    icon: 'Trophy',
+    tone: 'sun',
+    reward: 60,
+  },
+]
+
+export function getAchievement(id: string): Achievement | undefined {
+  return ACHIEVEMENTS.find((a) => a.id === id)
+}
